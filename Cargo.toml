@@ -1,0 +1,25 @@
+[package]
+name = "webgraph-example"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+webgraph = {git="https://github.com/vigna/webgraph-rs", rev="afd34d702ee6d6119bd8fa66d165dfd580262015"}
+webgraph-algo = {git="https://github.com/vigna/webgraph-rs", rev="afd34d702ee6d6119bd8fa66d165dfd580262015"}
+funcperm = "0.2.1"
+predicates = "3.1.2"
+epserde = "0.12.0"
+java-properties = "2.0.0"
+jiff = "0.2.5"
+anyhow = "1.0.102"
+dsi-bitstream = "0.9.1"
+dsi-progress-logger = "0.8"
+sux = { version = "0.14.0", features = ["epserde", "rayon", "mmap"] }
+rayon = "1.12.0"
+tempfile = "3.27.0"
+lender = "0.6.0"
+log = "0.4.22"
+env_logger = { version = "0.11.5", default-features = false, features = [
+    "auto-color",
+    "regex",
+] }
